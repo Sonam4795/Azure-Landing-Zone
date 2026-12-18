@@ -2,6 +2,7 @@ module "rg_module" {
   source = "../../module/azurerm_resource_group"
   rgs    = var.rg
 }
+
 module "vnet_module" {
   depends_on = [module.rg_module]
   source     = "../../module/azurerm_virtual_network"
@@ -48,9 +49,17 @@ module "vm_module" {
 
 # }
 
-# module "sql_server_module" {
-#   depends_on  = [module.rg_module]
-#   source      = "../../module/azurerm_sql_server"
-#   sql_servers = var.sql_server
+module "sql_server_module" {
+  depends_on  = [module.rg_module]
+  source      = "../../module/azurerm_sql_server"
+  sql_servers = var.sql_server
 
-# }
+}
+module "keyvault_module" {
+  depends_on = [module.rg_module]
+  source     = "../../module/azurerm_keyvault"
+  keyvaults  = var.keyvault
+
+}
+
+

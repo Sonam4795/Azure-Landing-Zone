@@ -3,7 +3,13 @@ rg = {
     name     = "pinki"
     location = "centralindia"
   }
+  rg2 = {
+    name     = "dev-rg2"
+    location = "centralindia"
+
+  }
 }
+
 vnet = {
   vnet1 = {
     name                = "chhotu"
@@ -94,9 +100,9 @@ vm = {
     name                 = "frontendvm"
     resource_group_name  = "pinki"
     location             = "centralindia"
-    size                 =  "Standard_B2s_v2"
-    admin_username       = "adminsonam"
-    admin_password       = "sona@123"
+    size                 = "Standard_B2s_v2"
+    admin_username       = "username"
+    admin_password       = "password"
     nic_name             = "kaka"
     caching              = "ReadWrite"
     storage_account_type = "Standard_LRS"
@@ -108,15 +114,16 @@ vm = {
     virtual_network_name = "chhotu"
     subnet_name          = "sona_sbn"
     nsg_name             = "namahnsg"
+    keyvault_name        = "sonamkv1"
   }
 
   vm2 = {
     name                 = "backendvm"
     resource_group_name  = "pinki"
     location             = "centralindia"
-    size                = "Standard_B2s_v2"
-    admin_username       = "adminsonam"
-    admin_password       = "sona@123"
+    size                 = "Standard_B2s_v2"
+    admin_username       = "username1"
+    admin_password       = "password1"
     nic_name             = "papa"
     caching              = "ReadWrite"
     storage_account_type = "Standard_LRS"
@@ -128,6 +135,7 @@ vm = {
     virtual_network_name = "chhotu"
     subnet_name          = "sonam_sbn"
     nsg_name             = "namahnsg1"
+    keyvault_name        = "sonamkv1"
 
   }
 }
@@ -172,7 +180,7 @@ nsg = {
 # sql_server = {
 #   sql_server1 = {
 #     name                         = "axionsqlserver12"
-#     resource_group_name          = "chinki"
+#     resource_group_name          = "pinki"
 #     location                     = "centralindia"
 #     version                      = "12.0"
 #     administrator_login          = "mradministrator"
@@ -182,7 +190,13 @@ nsg = {
 
 #   }
 # }
-
+# keyvault = {
+#   keyvault1 = {
+#     name                = "sonamkv1"
+#     location            = "centralindia"
+#     resource_group_name = "pinki"
+#   }
+# }
 
 
 
