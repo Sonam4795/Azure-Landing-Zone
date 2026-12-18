@@ -2,17 +2,17 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "4.1.0"
+      version = "=5.0.0"
     }
   }
 
-  #   backend "azurerm" {
-  #   resource_group_name  = "dev-rg"
-  #   storage_account_name = "devstg12345 "
-  #   container_name       = "devstgcontainer"
-  #   key                  = "terraform.tfstate"
+  backend "azurerm" {
+    resource_group_name  = "dev-rg"
+    storage_account_name = "devstg123456"
+    container_name       = "devstgcontainer"
+    key                  = "terraform.tfstate"
 
-  # }
+  }
 }
 
 provider "azurerm" {

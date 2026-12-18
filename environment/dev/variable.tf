@@ -5,7 +5,10 @@ variable "pip" {}
 variable "nic" {}
 variable "vm" {}
 variable "nsg" {}
-# variable "sql_server" {}
+variable "sql_server" {}
+
 
 # variable "bastion" {}
+
+variable "keyvault" {}
 
